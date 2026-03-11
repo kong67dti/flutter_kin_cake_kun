@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/kong67/flutter_kin_cake_kun/build/windows/x64/cmake_install.cmake",
+		"C:/kong67/flutter_kin_cake_kun/build/windows/x64/flutter/cmake_install.cmake",
+		"C:/kong67/flutter_kin_cake_kun/build/windows/x64/runner/cmake_install.cmake",
+		"C:/kong67/flutter_kin_cake_kun/build/windows/x64/plugins/url_launcher_windows/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
